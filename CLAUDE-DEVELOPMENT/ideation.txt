@@ -1,0 +1,36 @@
+STEP 1
+ONBOARDING ENTITIES
+
+ENTITY
+
+- name
+- type
+- location
+- contact details
+- socials
+- gender | age | dob
+
+STEP 2
+WE ASSIGN INVENTORY ITEMS TO THEM
+
+STEP 3
+GIVE THEM STORE LINK - TAILORED FOR THEM
+
+TRACK INCENTIVES
+- Invetory items -> collection -> against entity 
+- Entity level - we provide discounts
+
+STEP 4
+tracking incentive
+- ordered and delivered - selling price some percentage - configurable
+- post 15 days of any order delivered  - incentive is finalized
+
+Inventory 
+- For every variant - you need separate set of images
+- 
+
+we have two storefronts
+
+- 1 HS avenue - 
+- Entity storefront - entity presence - items - same ux 
+
